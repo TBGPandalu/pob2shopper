@@ -3,14 +3,12 @@ from __future__ import annotations
 import json
 import tempfile
 import unittest
-import xml.etree.ElementTree as ET
 import zlib
 from pathlib import Path
 
 from pob2shopper.pipeline import ShoppingPipeline
 from pob2shopper.pob import decode_build_payload, parse_build_xml
 from pob2shopper.trade import CN_TRADE_BASE, encode_trade_query
-
 
 ROOT = Path(__file__).resolve().parents[1]
 FINAL_XML = ROOT / "tests" / "fixtures" / "Pathfinder_IceShot_300D_Jewels.xml"

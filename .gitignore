@@ -8,5 +8,6 @@ __pycache__/
 *.py[cod]
 data/cache.sqlite3*
 outputs/*.zip
+outputs/*.bundle
 work/
 

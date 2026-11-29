@@ -26,4 +26,3 @@ def load_manifests(data_dir: Path | None = None) -> dict[str, dict[str, Any]]:
         if source_id:
             manifests[str(source_id)] = data
     return manifests
-

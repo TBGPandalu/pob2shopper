@@ -151,4 +151,3 @@ class ShoppingPipeline:
         if manifest is None:
             return self._generic_response(build)
         return self._manifest_response(build, manifest, cache_hit=use_cache)
-

@@ -5,6 +5,7 @@ from typing import Any
 from mcp.server.fastmcp import FastMCP
 
 from .pipeline import ShoppingPipeline
+from .pob import PobInputError
 
 mcp = FastMCP(
     "pob2shopper",
@@ -22,7 +23,7 @@ def pob2shopper_analyze(source: str, use_cache: bool = True) -> dict[str, Any]:
     try:
         result = ShoppingPipeline().analyze(source, use_cache=use_cache)
         return {"ok": True, **result}
-    except Exception as exc:
+    except PobInputError as exc:
         return {
             "ok": False,
             "error_type": type(exc).__name__,
@@ -36,4 +37,3 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
-

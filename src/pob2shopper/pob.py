@@ -11,7 +11,6 @@ from pathlib import Path
 from typing import Any
 from urllib.parse import urlparse
 
-
 USER_AGENT = "pob2shopper/0.1 (local deterministic build analyzer)"
 POBBIN_ID_RE = re.compile(r"(?:https?://(?:www\.)?pobb\.in/)?([A-Za-z0-9_-]{4,})/?$")
 MAX_POB_BYTES = 12 * 1024 * 1024
@@ -173,16 +172,16 @@ def parse_item_text(raw_text: str, *, item_id: str, slot: str) -> PobItem:
         lines = lines[1:]
 
     content_lines = [
-        line
-        for line in lines
-        if not any(line.startswith(prefix) for prefix in META_PREFIXES)
+        line for line in lines if not any(line.startswith(prefix) for prefix in META_PREFIXES)
     ]
     name = content_lines[0] if content_lines else "Unknown"
     base = content_lines[1] if len(content_lines) > 1 else name
 
     item_level = None
     quality = None
-    corrupted = any(line.upper() == "CORRUPTED" or line.upper() == "TWICE CORRUPTED" for line in lines)
+    corrupted = any(
+        line.upper() == "CORRUPTED" or line.upper() == "TWICE CORRUPTED" for line in lines
+    )
     for line in lines:
         if line.startswith("Item Level:"):
             item_level = _int_or_none(line)
@@ -190,9 +189,7 @@ def parse_item_text(raw_text: str, *, item_id: str, slot: str) -> PobItem:
             quality = _int_or_none(line)
 
     stat_lines = [
-        line
-        for line in content_lines[2:]
-        if line.upper() not in {"CORRUPTED", "TWICE CORRUPTED"}
+        line for line in content_lines[2:] if line.upper() not in {"CORRUPTED", "TWICE CORRUPTED"}
     ]
     return PobItem(
         item_id=item_id,
@@ -305,4 +302,3 @@ def parse_pob(source: str, *, timeout: float = 20.0) -> PobBuild:
     text, source_id = load_source_text(source, timeout=timeout)
     xml_text = decode_build_payload(text)
     return parse_build_xml(xml_text, source_url=source, source_id=source_id)
-

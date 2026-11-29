@@ -8,13 +8,8 @@ from urllib.parse import quote
 
 from .pob import PobItem
 
-
 CN_LEAGUE = "周年庆巅峰挑战"
-CN_TRADE_BASE = (
-    "https://poe.game.qq.com/trade2/search/poe2/"
-    + quote(CN_LEAGUE)
-    + "/"
-)
+CN_TRADE_BASE = "https://poe.game.qq.com/trade2/search/poe2/" + quote(CN_LEAGUE) + "/"
 
 CATEGORY_BY_BASE = {
     "Obliterator Bow": "weapon.bow",
@@ -83,4 +78,3 @@ def compact_item(item: PobItem) -> dict:
 
 def safe_text(value: object) -> str:
     return html.escape(str(value), quote=True)
-

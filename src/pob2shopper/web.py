@@ -8,7 +8,7 @@ from typing import Any
 from urllib.parse import urlparse
 
 from .pipeline import ShoppingPipeline
-
+from .pob import PobInputError
 
 WEB_DIR = Path(__file__).with_name("web")
 MAX_BODY_BYTES = 1_000_000
@@ -77,7 +77,7 @@ class AppHandler(BaseHTTPRequestHandler):
                 raise ValueError("POB source is required")
             result = self.pipeline.analyze(source)
             self._send_json(HTTPStatus.OK, result)
-        except Exception as exc:
+        except PobInputError as exc:
             self._send_json(
                 HTTPStatus.BAD_REQUEST,
                 {
@@ -99,4 +99,3 @@ def serve(*, host: str = "127.0.0.1", port: int = 8877) -> None:
         pass
     finally:
         server.server_close()
-
