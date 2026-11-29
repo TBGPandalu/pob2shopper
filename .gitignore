@@ -1,0 +1,12 @@
+.deps/
+.uv-cache/
+.venv/
+.pytest_cache/
+.ruff_cache/
+.mcp.json
+__pycache__/
+*.py[cod]
+data/cache.sqlite3*
+outputs/*.zip
+work/
+

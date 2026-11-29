@@ -1,0 +1,218 @@
+{
+  "pob_id": "kWmATsVFYWOP",
+  "source": "https://pobb.in/kWmATsVFYWOP",
+  "title": "Ice Shot Pathfinder · 300D 稀有珠宝优化版",
+  "status": "verified",
+  "confidence": "high",
+  "verified_at": "2026-11-29",
+  "verified_stats": {
+    "combined_dps": 382259.67,
+    "total_dps": 381695.86,
+    "crit_chance": 57.07,
+    "crit_multiplier": 717,
+    "attack_rate": 1.9503,
+    "ehp": 2334.19,
+    "item_rarity": 157,
+    "movement_speed": 42.6
+  },
+  "constraints": {
+    "rare_jewel_budget_divine": 300,
+    "legendary_jewels_excluded": true,
+    "required_item": "Cadiro's Gambit"
+  },
+  "groups": [
+    {
+      "title": "核心主装",
+      "items": [
+        {
+          "slot": "核心",
+          "name": "符纹 森灵 / 毁灭者之弓",
+          "detail": "物理 267–525；闪电 1–226；+4 投射物技能；+146% 额外箭矢；额外箭矢与 5% 全元素伤符文；物等 82",
+          "price": "1500D",
+          "seller": "清辉夜凝we23#7430",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnVPQQrCMBD8y3otpW2Kil8RKbGNEqhJiBtrKXsU8Q968xGe_I3iM0z0UlFvszM7s7MdrJGjW8OkA21QagUT4KoFil6KF6YdYGvEi68ggoWsUdi3ICtPi62pZSkxDoYizZKMJelwxPzuhtdOhOyV9ME5UfTTk-VDFkzj9MuT5gnRjGa9u-8-RW_uQcutxPbjHU-J8E_JUSy1_RQbwY1W8Vw3QL4eoOXVv2xeltopDFAq4zyA-2X3uB5u5-Ntf2pExgajnCUhiegJtIkY6FsBAAA",
+          "verified": true
+        },
+        {
+          "slot": "必需",
+          "name": "卡迪罗的赌局 / 精工箭袋",
+          "detail": "物等 80；+9% 攻速；Cadiro 特有效果；腐化",
+          "price": "1C",
+          "seller": "夜里#0991",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWOMQ6DMAxF7-KuCJXSgXCVCqEopJUlSEJwUBHK3KVH6NirdegtmsACQ7fv__2fPcNAnNwA5QzaEGoFJXA1gU-WJASXGWgycvEbSOCKLUm7BtgEW95NiwIpjYU6L1jGTqf8XITdkbdORnaHAZx5X_lqQ1jJ9WbeSMst0rR7zCnsAy_8JjjJm7b7mNtOO5v2DkdpwfuwR5Y3_w5wIbRTFCUq44KAz_v1fTwPR8ay2Pf-B6V1S8MgAQAA",
+          "verified": true
+        },
+        {
+          "slot": "头盔",
+          "name": "祸害 慧眼 / 帝国巨盔",
+          "detail": "护甲 509；35% 稀有度；+18% 火抗 / +18% 冰抗 / +35% 电抗",
+          "price": "1E",
+          "seller": "雾亥爱学习#0618",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWOMQ6CQBRE7_JtDRFBBa5iCNnAqpssLFn-GgnZ3jvY2GhnYamFp8EYb-EuNFDYzZ-Z_zINVEhQVRA1IEpkooAISFGDnnaJCdYNYF3Szs9gChvGkco-YJmx6aHkLGXo2IfEC92VH4SuPzfdPeGKWnbODNhbaB3reIDo0cngHkhJJMN6tMxY1E5LCdKtkOOQyFwo6ewozymC1qaHkmT_8CRNhSrQSlaUygj4nl7t8_I53t-3a_s4T2ZLN7AgrX_l1L0QKAEAAA",
+          "verified": true
+        },
+        {
+          "slot": "胸甲",
+          "name": "苍空 魔甲 / 懦夫护甲",
+          "detail": "+72 / +59 生命；+45 精魂；+27% 火抗；+34% 冰抗",
+          "price": "1E",
+          "seller": "举了个大栗子#3440",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWOvQrCMBSF3-W6llJt_OurSCkhjRpom5LeiKVkdXZzdRAEwb04-DTV5zCpSx3czj3n3I_TQIUUdQVRA7JEIQuIgBY1GK9PbLBqAOuS934KHqxFhlx9A5Fam-_LTDCBvntIwuViPCHBfD6z3R3NNHfsXFgwmRoTm3iA-KKTwT2QiiqB9c8ya3E3jVHkG6l-Q6pyqZXPtrxCMMbWUNH0H50yJnWBToqi1FZA1z67x6Frb6_L9X0-ve7HUUhI4FjGfAAh-Zu_KgEAAA",
+          "verified": true
+        },
+        {
+          "slot": "优化",
+          "name": "不祥 爪锋 / 海妖之鳞手套",
+          "detail": "2–52 攻击闪电伤；15% 攻速；18% 稀有度；+78 魔力",
+          "price": "2E",
+          "seller": "LUOboWEN1993#5160",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnVQywrCMBD8l_VapNt3vXsTPYkHEYltlEDblHQjlrL_bqKXinqbndmZfUwwkCA7wGoC3ZPSHaxAdCNw8FKccJyAxl6--BoCuKqGpHkLqna0fPSNqhQtveGchJhmEYZJ5HrvorHSZ7fKBec5c_DTlBUYx1GY5F8eTP954hLzpCjxxyAsmE98mu36vuE8q2fQCKNo_HiBo6T_QSVI3rT5FIVptTXLW6PvcgB2CwIZUf-LF1WlbUceqq63DsBmv7vow3qLZRkvUsxCn8L8BGqMGYSOAQAA",
+          "verified": true
+        },
+        {
+          "slot": "鞋",
+          "name": "暮色 夜星 / 符文使徒护腿",
+          "detail": "25% 移速；126% 护甲与 ES；+31% 冰抗 / +32% 电抗",
+          "price": "1E",
+          "seller": "李一一白#0023",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnVPQQrCMBD8y3otUhNT0a-ISGyjBGpT4kYsZcEXePfgP7z4G9FvuKmXigo5TGZ2Znda2KHGsINZC65G6yqYga4aoKRTWJi3gE1tOr6ABNa2ROPfgi2YNoe6tLnFYTQshVCpknKiJjy712UwMXtrOVgoouSnSUoxysQ0Hasv00hkRAta9Ba_D1r2_j3otbfYfPRhysRCuUazcf5T1H7rgh-unOOyxAcCel38S9d57kKFEdqqDgzgcTndr0d-z_NtkKZCxhSiF5NZMA1aAQAA",
+          "verified": true
+        },
+        {
+          "slot": "腰带",
+          "name": "狂喜 护腰环 / 重革腰带",
+          "detail": "3 咒符位；+26 力量；17% 药剂生命回复；26% 咒符持续时间",
+          "price": "1E",
+          "seller": "天青烟雨色#6523",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWOsQ6CQBBE_2VtCUFEQvgVQ8gJp7kE78ixGAm5ysrW1hgbC239J6P8hXvQQGE3OzP7Mi1UyLCuIG5BlSiUhBiYbMA4fULBqgVsSt77OTiwEQVyPQQiJ5sfykJkAl37kAZe5AXzKAwC6u5ZUXPL3gkC-6ExiUlGiAGdju6R1EwLbCbLyOJ2WsaQb5WehizLeFWR6655gWAMFVGz_B-f-qqWaKWQZU0C3vdndz1_jrfu8vieXrNw6S8syJgfTpi12ykBAAA",
+          "verified": true
+        },
+        {
+          "slot": "项链",
+          "name": "天启 护心符 / 日曜项链",
+          "detail": "总 55 精魂；+2 投射物技能；+32 力量 / +24 敏捷",
+          "price": "1D",
+          "seller": "elogexzy#8709",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWP3Q6DIAyF36W7XYzbzPx5lcUYgp0hQSBQFpnh3Qd6oxe7a885_dqu4IiRd9CtoA0JraADpgLE6-Yk47UCBYObPsIV3kIS2t0QY5JxMVJwQUUeGB5tc7tXZV0_U_bDpMfMnkUCV1WMfewPiB09HPpDaZkVFE6XJQnzaZwRTtqeTcY5OpfUgs1eIkGMKUqWjf82pAntFeVSKOMpPyP1hMs3XJq6bDMhxh9C5Ap3JAEAAA",
+          "verified": true
+        },
+        {
+          "slot": "戒指 1",
+          "name": "精魂 之旋 / 三相戒指",
+          "detail": "+10% 全元素抗；14–24 冰伤；31% 稀有度；+37% 火抗",
+          "price": "5C",
+          "seller": "落九天#6334",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWOQQ6CMBBF7zJuDQmWqHAVQ0gDlUyCpSlTIyG9gxdw58YjuPA2mngMp7CBhbs___95-QN0JMl1kA3QGsJWQwZS9-DXY8LBYQDqjRr9CtZwxIaUnQKs2FYX02CJFIWHQqTxLtmncbLh7lk2TgX2CRksYu9zn88QE7qY3TNppUXqF8vYUmFaKUnVrV2GsixV17EbWdQ1eM9FsrL6x-d-6zQFido4FvC9vt7P2-f-WG2FSALC-x_hsC6_IwEAAA",
+          "verified": true
+        },
+        {
+          "slot": "戒指 2",
+          "name": "Andvarius / 金光戒指",
+          "detail": "总 73% 稀有度；+10 敏捷；-20% 全元素抗",
+          "price": "8E",
+          "seller": "女马炸了#7424",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWOPQ6CQBCF7zK2hATE8HMVY8gGVjIJLrjMGgnZxsKbWJjY2RjPozHewgEaKOzevPfmm-mgIUGmgaSDqiasFCQgVAvWGRIO1h1QW8vBz8GBLZYk9RhgzrY81iVmSG6_kC5jLwyi2At87h5EaWTP3iGDV5G1G7uZIEZ0OpknUguN1M4-Mwr3DOTnMkGyqPQ8Flkmm4ZdV6MqwFoukhb5vwvcr4yiXqKqDQt4X-7f6-1zerye50UY-EFPsfYHHGTqXygBAAA",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "title": "六枚稀有珠宝 · 合计 300D",
+      "items": [
+        {
+          "slot": "",
+          "name": "活尸光芒",
+          "detail": "暴伤 30% / 攻速 6% / 攻击伤 16% / 后缀效果 53%",
+          "price": "45D",
+          "seller": "刀斩天下#2331",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWRTWrDMBCF7zLdmiJpJNvkKiUEYatFxZGNIicxRtBlofuuW-gmN-gul2maa1RqEnBwvHvz882DNz2snHTtCmY91I3TtYEZSNOBT8B1jQrVcf953H9A8r8ZFh_6y0SaMrQfdeWUPQ10Gdpq21S60O4-AgvMKCcEM5KH3bWsWhW9ljoYIUlgKbdReJ_cpNOcIjLCsxGcntl0CmU5R0a5oGNjeoHpNM0zwRjNxNhZ4JkW6P3czwcRnKJZDOqBtNJq110lHVoqRl1Ip55qez18VhtVgffxFVaWU2dlUdStcVFq07RBwOH15fd9d_ja_Xy_3TFEGq94_wfVtJMm7QEAAA",
+          "verified": true
+        },
+        {
+          "slot": "",
+          "name": "末日之星",
+          "detail": "暴伤 24% / 攻速 6% / 攻击伤 8% / 后缀效果 51%",
+          "price": "50D",
+          "seller": "特教吴彦祖#0593",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWRTU7DMBCF72K2UeXf2PQqqKqsxCCj1InSCW0U-QDs2IDEDhZwAjYsUE9Tcg1sGqRUIbuZefPNk950aAsami1adqiswJYOLZF2LfIJgrYyoesPr_3hBSW_m2HxqvtTtMvD-NoWYOqTYPMwNvuqsJmFRQTWTBKOMZNYhd07XTQmem1sMKI8QRu9j4X3yb90qghjFHM5gdOBTedQqjijhAsyNVYDq2ZZLgWlRIqpryADLIj3K78aBXAKZj3qR2WtawvtWc5hZGLQmQZzU9bn4q3ZmQJ5Hx9R63zurM6ysnEQS-uqBuLD7j-_H5-PDx_Hr_f-7ekCi0sWD3n_A4rDs8DuAQAA",
+          "verified": true
+        },
+        {
+          "slot": "",
+          "name": "日象蚀骨",
+          "detail": "暴伤 27% / 攻速 6% / 攻击伤 14% / 后缀效果 60% / +1 智力；腐化",
+          "price": "78D",
+          "seller": "senen1990#3331",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWRW2rDMBBF9zL5NUUvW062UkIQ9jQoOLKR5TbGzF7alWQ52UalPMAh8d-dx5kLdybogwlDD5sJ2i7Y1sEGjBuBMghjh7G6nP8u51_Irptx8XN6TIyrY_vLNgH9bWDr2MZT19jKho8E7KTmijGpWRl3v00zYPI62mgkdAZHc0qCKHtLFyWXUjClX-DizhZLqCiVFFzl_NWYqzvM1SKtdC4E1_kbZ_awZkRb2s4iuEWzm9Uz6Y23YXxKOrYwRV2ZgPvWPw8P-IMNEKVXeFMvnTVV1Q4uJGldN0QBPTp0fL1mKyklTyeI_gG2jS--6gEAAA",
+          "verified": true
+        },
+        {
+          "slot": "",
+          "name": "种裔切口",
+          "detail": "攻击暴击率 24% / 攻速 6% / 投射物伤害 14% / 后缀效果 51%",
+          "price": "120D",
+          "seller": "阿飞2018#6318",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWRX4rCMBDG7zK-FumkaVq9ioiENkqWmpaY7lrK3MOnZZc9SI8j3sJkVaho377585sPvunh4KRrD7DsoW6crg0sQZoOKALXNcpX5-H3PPxA9L_pF1f9YyJN6dtbXTllbwNd-rY6NpUutJsHYMNwwRE5xuh3P2XVquC1196I8Qj28hgEUfSWFjkmCYt59gKLOyumUMyTRZwJ8YbFhzFOGjOepYxhlr7SKd7pFInWtB5FcItmM6pH0kqrXfeUtG-pEHUhndrV9nn4ob5UBUThFVaWU2dlUdStcUFq07RewOU0XP6-WYz5TCSYhxtEV-1Z9HXrAQAA",
+          "verified": true
+        },
+        {
+          "slot": "",
+          "name": "鲜明歇息",
+          "detail": "攻击暴击率 13% / 攻速 4% / 攻击伤 14%",
+          "price": "5D",
+          "seller": "法外狂徒张三酱#1269",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWQwUrDQBCG32W8Buls1pr2VaSUIVllJd2E7UYbwl4ED-JN0HMFX0C8eBD7MsbgWzjbWkipvf3zz3zzM9PA3JGr5jBuoCidLgyMgUwNPgJXl4qrbvXcrZYQrSd58KzZdshkbJ_r3Cm7aeiMbbUoc51qdxyAqcCRRJQ4QJ69orxSIWumOQjjCGa0CML76F96mGAci4E83YPlHysPoSKRsUB5gsl-8BZGpid-0jtic9y0V_ekJatdvfMrtlR4VkpOXRR2t3mprlUO3odnWsoOraU0LSrjgtSmrFjA99tj-_LU3d-0nw_tx_Lr_e7n9vUIxXAU1nn_CypbZce4AQAA",
+          "verified": true
+        },
+        {
+          "slot": "",
+          "name": "邪风迷幻",
+          "detail": "攻击暴击率 7% / 攻速 4% / 攻击伤 15%",
+          "price": "2D",
+          "seller": "QAQ柠檬#2509",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWQTW7CQAyF7-JuoyqeTEpg1yOwrhCykmk1VZhEw6QlinyWwhb1DtwGrlFPoVIQZeW_99nyG2AdKHRrmA3QtME2DmZArgdOIPStkep02J0OW0h-lSJ8Gf4m5Cppv9o6GH8e2EraZtPWtrThMQJLhVONqDFF0X5Q3Zl4a2Xl0CSBFW0kMif_sk8FZplK9eQG1RdU30NVoTOFOsfihsX8AmPOvODF6IXza8tRPUo9eRv6K6ekZaJVJQXz1vjr4bv5NDUwRys9VffWUlk2nQsxta7tJIH58_z4tT3uvx9Unk7jCuYfrFOhKqoBAAA",
+          "verified": true
+        }
+      ]
+    },
+    {
+      "title": "两枚传奇珠宝",
+      "items": [
+        {
+          "slot": "",
+          "name": "天神之音 / Voices",
+          "detail": "物等 79；配置 2 个恶劣之珠宝插槽；腐化",
+          "price": "559D",
+          "seller": "快乐至上#1663",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnWOQQ6CMBBF7zJuiYmQEOAqhpCmVDOmtlimKiFdm7jyHi7d6MrLYOIxLLCBhbs_82Zefgs1MbI1ZC3oilAryICpBlwwEA_WLVBTiWFfQgAblCTMCLD0a3GuJHKkZf9QRGmYpmkUJYm_PTJpRe_eoxeHzuUunxhGczGZJ9Ewg9TMilmFB-_z3TgjsdVmjnfiJCQ45zkZVv4TM861VdRHVJX1AT7ve_e6fS-P7nldrOI46i3O_QC3r7YmHgEAAA",
+          "verified": true
+        },
+        {
+          "slot": "",
+          "name": "泉井之心 / Heart of the Well",
+          "detail": "物等 82；14% 额外火焰伤害；12% 额外混沌伤害",
+          "price": "1D",
+          "seller": "夏天#2954",
+          "url": "https://poe.game.qq.com/trade2/search/poe2/%E5%91%A8%E5%B9%B4%E5%BA%86%E5%B7%85%E5%B3%B0%E6%8C%91%E6%88%98/H4sIAAAAAAACCnVPWw6CQAy8S_0lhjeuVzGEbGA1Nbjg0lUJ6Rm8BD8ejHu46A9G_Zt2OtOZATqSZDvYDtC0hI2GLUjdA3svxhG7Aahv1WtfgQd7rEmZN4GVW6tbW2OJtJ4FReQHSZoKP03c7UXWVs3eJ3TGQczs_RZFYpNtMpGIb1HInHO--PvOUyzmBTTSIPUfdazGszN0jUpJ6tCYT_qorqoGdtGAjKz-GcuybKymGaJurQMwjfdpfKxCkcSznvkJv3YOmU4BAAA",
+          "verified": true
+        }
+      ]
+    }
+  ],
+  "totals": [
+    {
+      "label": "整套挂单价",
+      "value": "2,361D + 14E + 6C"
+    },
+    {
+      "label": "全部珠宝价格",
+      "value": "860D"
+    }
+  ],
+  "notes": [
+    "六枚稀有珠宝合计 300D。",
+    "Voices 559D 与 Heart of the Well 1D 不计入 300D 限制。",
+    "六条稀有珠宝链接在生成时均验证为唯一挂单。",
+    "市场价格和库存会变化，购买前应重新打开链接。"
+  ]
+}

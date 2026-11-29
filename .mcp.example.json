@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "poe2brain": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "<POB2SHOPPER_ROOT>/.deps/poe2brain",
+        "run",
+        "poe2brain-mcp"
+      ]
+    },
+    "pob2shopper": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "<POB2SHOPPER_ROOT>",
+        "run",
+        "pob2shopper-mcp"
+      ]
+    }
+  }
+}
+

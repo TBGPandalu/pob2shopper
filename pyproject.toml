@@ -1,0 +1,25 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pob2shopper"
+version = "0.2.0"
+description = "Deterministic POB-to-market shopping reports with an MCP adapter."
+requires-python = ">=3.11,<3.14"
+dependencies = [
+    "mcp==1.30.0",
+]
+
+[project.scripts]
+pob2shopper = "pob2shopper.cli:main"
+pob2shopper-mcp = "pob2shopper.mcp_server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pob2shopper"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+src = ["src", "tests"]
+
