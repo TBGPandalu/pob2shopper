@@ -94,7 +94,7 @@ poe2brain 首次使用时会要求选择国服或国际服。
 
 本仓库不包含 `poe2brain` 源码；安装时从上游仓库拉取并固定在 `install.ps1` 中的 commit。这样上游许可、更新和归属保持独立。
 
-`poe2brain` 使用 GPL-3.0-only。POB2Shopper 自身目前未声明许可证；公开发布前请根据你的意图补上 `LICENSE`。
+POB2Shopper 与 `poe2brain` 均使用 GPL-3.0-only。修改并对外发布本项目时，需要按 GPL 提供对应源码。
 
 ## 开发与测试
 
