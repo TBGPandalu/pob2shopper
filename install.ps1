@@ -110,8 +110,11 @@ if (-not (Test-Path -LiteralPath (Join-Path $poe2Dir ".git"))) {
         Invoke-Checked git @("clone", $Poe2BrainFallbackRepo, $poe2Dir)
     }
 } else {
-    Write-Host "Refreshing the existing poe2brain checkout..."
-    Invoke-Checked git @("-C", $poe2Dir, "fetch", "--all", "--tags")
+    & git -C $poe2Dir cat-file -e "${Poe2BrainRef}^{commit}" 2>$null
+    if ($LASTEXITCODE -ne 0) {
+        Write-Host "Refreshing the existing poe2brain checkout..."
+        Invoke-Checked git @("-C", $poe2Dir, "fetch", "--all", "--tags")
+    }
 }
 
 Write-Host "Checking out poe2brain $Poe2BrainRef ..."
